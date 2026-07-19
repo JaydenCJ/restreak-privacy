@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restreak — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 40px 22px 80px; color: #1c1c1e; background: #fff; }
+  @media (prefers-color-scheme: dark){ body{ background:#0e1018; color:#e8e8ee;} a{color:#5cc8f2;} h1,h2{color:#fff;} summary{color:#fff;} }
+  h1 { font-size: 1.7rem; margin-bottom: .2em; }
+  h2 { font-size: 1.15rem; margin-top: 2em; }
+  .updated { color: #888; font-size: .9rem; }
+  a { color: #0a84ff; }
+  ul { padding-left: 1.2em; }
+  li { margin: .3em 0; }
+  code { background: rgba(128,128,128,.15); padding: 1px 5px; border-radius: 4px; }
+  details { border: 1px solid rgba(128,128,128,.35); border-radius: 10px; padding: 12px 16px; margin: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 10px 0 0; }
+</style>
+</head>
+<body>
+<h1>Restreak — Support</h1>
+<p class="updated">Last updated: July 8, 2026</p>
+
+<p>Restreak is built by one person, and every support email is read and answered by that person. No bots, no templates.</p>
+
+<h2>Contact</h2>
+<p>The fastest way to get help is to email directly:
+<a href="mailto:gijirokuman@gmail.com?subject=Restreak%20support">gijirokuman@gmail.com</a>.
+Typical reply time is 24&ndash;72 hours. If you don't hear back within a week, the message got lost &mdash; please email again.</p>
+
+<h2>Common questions</h2>
+
+<details>
+  <summary>I paid but the app still shows the paywall</summary>
+  <p>Open <strong>Settings &rarr; Restore purchase</strong>. This asks the App Store to send your purchase receipt back to Restreak; the unlock should appear within a few seconds. If it doesn't, email me your approximate purchase date and I'll help you sort it out with Apple.</p>
+</details>
+
+<details>
+  <summary>My streak disappeared / shows the wrong day count</summary>
+  <p>Restreak uses event-sourced storage &mdash; every check-in, reset, and restart is stored as a separate event, and the streak is computed from that log. If something looks off, please email a screenshot and a description of what you expected. If you ever exported a CSV, attach it too.</p>
+</details>
+
+<details>
+  <summary>I want to move to a new device and keep my data</summary>
+  <p>Your data is stored on-device and is included in your normal iPhone backup, so restoring your new device from an iCloud or computer backup carries Restreak's data across. You can also use <strong>Settings &rarr; Export CSV</strong> to keep your own copy of your history.</p>
+</details>
+
+<details>
+  <summary>How do I cancel? I want a refund.</summary>
+  <p>Restreak is a one-time purchase, not a subscription, so there is nothing to cancel. Refunds for App Store purchases are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. I have no control over Apple's refund decisions, but if you run into trouble, email me and I'll see what I can do.</p>
+</details>
+
+<details>
+  <summary>Apple Health / Face ID isn't working</summary>
+  <p>Check iOS <strong>Settings &rarr; Restreak</strong> and make sure the Health and Face ID permissions are granted. If a permission was denied once, the app cannot ask again &mdash; it has to be granted in iOS Settings manually.</p>
+</details>
+
+<details>
+  <summary>Can I use Restreak for a different habit?</summary>
+  <p>Yes. Restreak is a streak / habit-reset tracker and the mechanics work identically for any binary habit you're trying to reset.</p>
+</details>
+
+<details>
+  <summary>I have a feature request</summary>
+  <p>Email me. Restreak is a deliberately small app &mdash; I read every request and add the ones that strengthen what's already here. Things I won't add: subscriptions, community features, AI chat, social leaderboards.</p>
+</details>
+
+<h2>Bug reports</h2>
+<p>If you find a bug, the most useful things to include in your email:</p>
+<ul>
+  <li>iPhone / iPad model and iOS version</li>
+  <li>Restreak version (the Version row in Settings)</li>
+  <li>What you did, what happened, what you expected</li>
+  <li>Screenshot or screen recording if visual</li>
+</ul>
+
+<h2>Privacy &amp; data</h2>
+<p>Restreak does not collect any of your data. See the <a href="./">Privacy Policy</a> for details.</p>
+
+</body>
+</html>
